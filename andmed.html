@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sisesta andmed</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-globe"></i> domeenipood.ee</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-search"></i> Domeenid</a></li>
+        <li class="nav-item"><a class="nav-link" href="andmed.html"><i class="bi bi-cart"></i> Ostukorv</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4" style="max-width: 900px;">
+
+  <p class="text-center mb-4">1. Vali domeen &nbsp;|&nbsp; <strong>2. Sisesta andmed</strong> &nbsp;|&nbsp; 3. Maksa ja kasuta</p>
+
+  <h1>Sisesta andmed</h1>
+
+  <div class="row mt-3">
+
+    <div class="col-md-7">
+      <form action="valmis.html">
+
+        <p class="mb-1">Kellele arve tehakse?</p>
+        <div class="form-check form-check-inline mb-3">
+          <input class="form-check-input" type="radio" name="tuup" id="eraisik" checked>
+          <label class="form-check-label" for="eraisik">Eraisikule</label>
+        </div>
+        <div class="form-check form-check-inline mb-3">
+          <input class="form-check-input" type="radio" name="tuup" id="firma">
+          <label class="form-check-label" for="firma">Ettevõttele</label>
+        </div>
+
+        <div class="mb-3">
+          <label for="nimi" class="form-label">Nimi</label>
+          <input type="text" class="form-control" id="nimi" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">E-post</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="firmanimi" class="form-label">Ettevõtte nimetus (ainult ettevõttele)</label>
+          <input type="text" class="form-control" id="firmanimi">
+        </div>
+
+        <div class="mb-3">
+          <label for="regkood" class="form-label">Ettevõtte registrikood (ainult ettevõttele)</label>
+          <input type="text" class="form-control" id="regkood">
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="ok" required>
+          <label class="form-check-label" for="ok">
+            Nõustun <a href="#" data-bs-toggle="modal" data-bs-target="#tingimused">tingimustega</a>
+          </label>
+        </div>
+
+        <a href="index.html" class="btn btn-outline-primary">Tagasi</a>
+        <button type="submit" class="btn btn-primary">Kinnita tellimus</button>
+      </form>
+    </div>
+
+
+    <div class="col-md-5 mt-4 mt-md-0">
+      <div class="card p-3">
+        <h2 class="h5">Kokkuvõte tellimusest</h2>
+        <ol class="mb-2">
+          <li>Domeen: minufirma.ee</li>
+          <li>Periood: 1 aasta</li>
+          <li>Hind kokku: 14,90 €</li>
+          <li>Käibemaks 24%: 3,58 €</li>
+        </ol>
+        <p class="mb-0"><strong>Lõppsumma: 18,48 €</strong></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="modal fade" id="tingimused" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h5">Tingimused</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>Domeen registreeritakse valitud perioodiks. Arve saadetakse e-postile ja domeen aktiveeritakse pärast arve tasumist. Andmeid kasutatakse ainult domeeni registreerimiseks.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Sain aru</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="text-center py-3 mt-5">domeenipood.ee</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

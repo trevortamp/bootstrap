@@ -1,0 +1,87 @@
+
+body {
+  background-color: #eef3f5;
+  font-family: 'Trebuchet MS', Verdana, sans-serif;
+  color: #222;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #1d3a4a;
+}
+
+.btn-primary {
+  --bs-btn-bg: #1d7a74;
+  --bs-btn-color: #ffffff;
+  --bs-btn-border-color: #14524e;
+  --bs-btn-hover-bg: #14524e;
+  --bs-btn-hover-border-color: #14524e;
+  --bs-btn-active-bg: #14524e;
+  --bs-btn-active-border-color: #14524e;
+  --bs-btn-border-radius: 20px;
+  --bs-btn-padding-x: 24px;
+  --bs-btn-padding-y: 10px;
+  --bs-btn-border-width: 2px;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #1d7a74;
+  --bs-btn-border-color: #1d7a74;
+  --bs-btn-hover-bg: #1d7a74;
+  --bs-btn-hover-border-color: #1d7a74;
+  --bs-btn-active-bg: #14524e;
+  --bs-btn-border-radius: 20px;
+}
+
+.form-control, .form-select {
+  color: #1d3a4a;
+  background-color: #ffffff;
+  border: 2px solid #8fb3b0;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #1d7a74;
+  box-shadow: 0 0 0 0.2rem rgba(29, 122, 116, 0.25);
+}
+
+.input-group-text {
+  background-color: #1d3a4a;
+  color: white;
+  border: 2px solid #1d3a4a;
+}
+
+.navbar {
+  background-color: #1d3a4a;
+  border-bottom: 4px solid #1d7a74;
+}
+
+.navbar-brand {
+  color: white;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.navbar-nav .nav-link {
+  color: #d5e3e8;
+  font-size: 17px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: white;
+}
+
+/* Kaardid */
+.card {
+  --bs-card-border-color: #8fb3b0;
+  --bs-card-border-radius: 16px;
+}
+
+/* Jalus */
+footer {
+  background-color: #1d3a4a;
+  color: #d5e3e8;
+}
