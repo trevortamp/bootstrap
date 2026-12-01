@@ -74,13 +74,12 @@ h1, h2, h3 {
   color: white;
 }
 
-/* Kaardid */
+
 .card {
   --bs-card-border-color: #8fb3b0;
   --bs-card-border-radius: 16px;
 }
 
-/* Jalus */
 footer {
   background-color: #1d3a4a;
   color: #d5e3e8;
